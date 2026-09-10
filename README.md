@@ -167,5 +167,5 @@ This project is licensed under the **MIT License** — free to use, modify, and 
 
 ---
 
-> *"None of us is as smart as all of us."* — Kenneth Blanchard  
+> *"None of us is as smart as all of us."* — Kenneth Blanchard
  developed for academic and portfolio purposes to demonstrate Computational Intelligence concepts.*
